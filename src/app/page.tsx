@@ -1,12 +1,13 @@
 import Image from "next/image";
-
+import Hero from "@/components/home/hero";
 export default function Home() {
 
 	return (
-		<div className="grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20 font-[family-name:var(--font-geist-sans)]">
+		<div className="items-center justify-items-center">
 			<main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-				<Image src="/logo-424242.svg" alt="logo" width={180} height={38} priority />
-				<div className="h-100">Win Together. Build States.</div>
+				<section id="hero" className="scroll-mt-18">
+					<Hero />
+				</section>
 				{/* 页面内容部分 */}
 				<section id="un-token" className="h-100 scroll-mt-18">$UN Token</section>
 				<section id="how-it-works" className="h-100 scroll-mt-18">How it works</section>
