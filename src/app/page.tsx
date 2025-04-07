@@ -1,10 +1,11 @@
 import Image from "next/image";
 import Hero from "@/components/home/hero";
+import RoadMap from "@/components/home/roadMap";
 export default function Home() {
 
 	return (
 		<div className="items-center justify-items-center">
-			<main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
+			<main className="flex flex-col gap-[32px] row-start-2">
 				<section id="hero" className="scroll-mt-18">
 					<Hero />
 				</section>
@@ -14,7 +15,9 @@ export default function Home() {
 				<section id="team" className="h-100 scroll-mt-18">Team</section>
 				<section id="whitepaper" className="h-100 scroll-mt-18">Whitepaper</section>
 				<section id="advisors" className="h-100 scroll-mt-18">Advisors</section>
-				<section id="roadmap" className="h-100 scroll-mt-18">Roadmap</section>
+				<section id="roadmap" className="h-100 scroll-mt-18">
+				<RoadMap />
+				</section>
 			</main>
 		</div>
 	);
